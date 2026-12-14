@@ -7,6 +7,15 @@ const transformIgnorePackages = [
   '@asamuzakjp',
   '@csstools',
   '@papillonbits',
+  'bcp-47',
+  'bcp-47-match',
+  'is-alphanumerical',
+  'is-alphabetical',
+  'is-decimal',
+  'character-entities',
+  'lru-cache',
+  'tough-cookie',
+  'parse5-parser-stream',
 ].join('|')
 
 export const transformIgnorePatterns = [`node_modules/(?!((@)?${transformIgnorePackages})/)`]

@@ -41,7 +41,7 @@
 
 @mixin labels--inline {
   display: inline;
-  // stylelint-disable-next-line primer/spacing
+  // stylelint-disable-next-line value-no-invalid, primer/spacing
   padding: 0.12em $em-spacer-5;
   // stylelint-disable-next-line primer/typography
   font-size: 85%;

@@ -87,7 +87,7 @@
 
 // Gutters
 // Apply padding and a negative margin to the outside of the container
-// stylelint-disable primer/spacing
+// stylelint-disable value-no-invalid, primer/spacing
 @mixin gutters($gutter-width: var(--base-size-16)) {
   margin-right: calc($gutter-width * -1);
   margin-left: calc($gutter-width * -1);
